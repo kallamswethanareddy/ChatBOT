@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "question": "hi",
+      "answer": "hello"
+    },
+    {
+      "question": "yo",
+      "answer": "yo!!"
+    },
+    {
+      "question": "yo hi",
+      "answer": "hey bro"
+    },
+    {
+      "question": "hi hey",
+      "answer": "hello hi"
+    },
+    {
+      "question": "how are you?",
+      "answer": "I'm fine, thank you!! What about you?"
+    }
+  ]
+}
